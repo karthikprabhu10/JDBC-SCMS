@@ -1,0 +1,24 @@
+|-- pom.xml
+|-- src
+    |-- main
+        |-- java
+            |-- com
+                |-- jsp
+                    |-- connection
+                        |-- Resource.java
+                        |-- Resources.java
+                    |-- crud
+                        |-- CrudCourse.java
+                        |-- CrudEnrollment.java
+                        |-- CrudStudent.java
+            |-- menu
+                |-- CourseCrudMenu.java
+                |-- Driver.java
+                |-- EnrollmentMenu.java
+                |-- StudentCrudMenu.java
+            |-- MetaData
+                |-- DriverMetaData.java
+        |-- resources
+    |-- test
+        |-- java
+        |-- resources
